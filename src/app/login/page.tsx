@@ -4,6 +4,7 @@
 import { useEffect, useState } from "react";
 import { createClient } from "@/lib/supabase/client";
 import { Arch, Divider, Icon } from "./art";
+import Pomegranate from "../Logo";
 import "./landing.css";
 
 type Status = "idle" | "sending" | "sent";
@@ -81,7 +82,7 @@ export default function LoginPage() {
     <main className="landing">
       <div className="in">
         <div className="top">
-          <span className="mark">NOOSH</span>
+          <span className="brand"><Pomegranate size={28} /><span className="mark">NOOSH</span></span>
           <button className="toplink" type="button" onClick={() => document.getElementById("email-top")?.focus()}>Sign in</button>
         </div>
 
@@ -112,6 +113,7 @@ export default function LoginPage() {
           <h2 className="serif">Shop once. <em>Eat well all week.</em></h2>
           {form("email-bottom")}
         </div>
+        <div className="signoff"><Pomegranate size={44} title="NOOSH" /></div>
         <div className="lfoot">NOOSH · made with care for your kitchen</div>
       </div>
     </main>

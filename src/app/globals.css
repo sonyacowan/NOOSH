@@ -193,3 +193,7 @@ details[open] .chev{transform:rotate(90deg)}
 .share{margin:10px 0 0}
 .share-btn{margin-top:0;padding:12px 20px}
 .share-msg{font-size:.85rem;color:var(--gold-strong);text-align:center;margin-top:8px}
+
+/* pomegranate mark next to the wordmark */
+h1.brand{display:inline-flex;align-items:center;gap:10px;margin:0}
+h1.brand .mark{font-family:var(--font-serif),Georgia,serif;font-weight:400;font-size:1.35rem;letter-spacing:.34em}

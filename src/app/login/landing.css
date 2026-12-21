@@ -67,3 +67,7 @@ body:has(.landing){background:#2A201D}
 .landing .or{display:flex;align-items:center;gap:12px;color:var(--l-muted);font-size:.82rem;margin:6px 0 -6px}
 .landing .or::before,.landing .or::after{content:"";flex:1;height:1px;background:var(--l-line)}
 .landing .form.tight{margin-top:10px}
+
+/* pomegranate mark next to the wordmark, and a quiet sign-off above the footer */
+.landing .brand{display:inline-flex;align-items:center;gap:10px}
+.landing .signoff{display:flex;justify-content:center;margin-top:40px;opacity:.9}

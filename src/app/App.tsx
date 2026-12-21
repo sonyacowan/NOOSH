@@ -4,6 +4,7 @@
 // It reads and writes the database directly; Row Level Security keeps it to this user's rows.
 import { useMemo, useRef, useState } from "react";
 import { createClient } from "@/lib/supabase/client";
+import Pomegranate from "./Logo";
 import { DEFAULT_PREFS, MEALS, type Meal, type MealPlan, type PlanRow, type Preferences } from "@/lib/types";
 
 type View = "plan" | "left" | "prefs";
@@ -102,7 +103,7 @@ export default function App(props: {
     <>
       <div className="wrap">
         <header className="top">
-          <h1 className="mark">NOOSH</h1>
+          <h1 className="brand"><Pomegranate size={28} /><span className="mark">NOOSH</span></h1>
           <span className="weekpill">Week {plan?.week ?? 1}</span>
         </header>
 
